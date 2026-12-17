@@ -305,7 +305,6 @@ Map<String, int> createNewOrder(
   stdout.write(AppConstants.enterOrderQuantityPrompt);
   String? quantityInput = stdin.readLineSync();
   int? orderQuantity = parseQuantity(quantityInput);
-
   if (orderQuantity == null || orderQuantity <= 0) {
     print('--> [Error] Invalid quantity. Please enter a positive number.');
     return {'nextOrderId': nextOrderId};
