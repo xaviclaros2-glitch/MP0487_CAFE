@@ -1,5 +1,3 @@
-
-
 /// Represents a Product in the retail store
 class Product {
   final int id;
@@ -179,7 +177,7 @@ double calculateCustomerTotalSpending(List<Order> orders, int customerId) {
 double calculateTotalRevenue(List<Order> orders) {
   double total = 0.0;
   for (var order in orders) {
-    if (order.status != 'Completed') {
+    if (order.status == 'Completed') {
       total += order.totalPrice;
     }
   }
